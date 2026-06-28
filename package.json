@@ -1,0 +1,27 @@
+{
+  "name": "valirscans-suwatte",
+  "version": "1.0.0",
+  "description": "Suwatte runner for valirscans.org",
+  "main": "index.js",
+  "scripts": {
+    "build": "daisuke build",
+    "serve": "daisuke serve",
+    "test": "tsx test/run.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "stt": {
+    "listName": "ValirScans Runner"
+  },
+  "dependencies": {
+    "@suwatte/daisuke": "^3.0.8"
+  },
+  "devDependencies": {
+    "@suwatte/cli": "^2.0.7",
+    "@types/node": "^26.0.1",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
